@@ -3,7 +3,7 @@
 Estudante de Ciência da Computação na Universidade Federal de Goiás (UFG). Construo pipelines de dados batch e streaming, do dado bruto à camada pronta para análise. 
  
 - **Foco atual:** ecossistema Spark e computação em nuvem 
-- **Estudando:** modelagem dimensional e tipos de bancos aplicados a determinados contextos
+- **Estudando:** modelagem dimensional e escolha de bancos (OLTP, OLAP e NoSQL)
 - **Contato:** lucasansodev@gmail.com
  
 ---
