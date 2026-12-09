@@ -1,57 +1,26 @@
-# Olá, eu sou o Lucas! 
-
-Estudante de Ciência da Computação na Universidade Federal de Goiás (UFG). Atualmente focado em construir arquiteturas de dados escaláveis e pipelines de alto desempenho.
-
+# Lucas Santos · Engenharia de Dados
+ 
+Estudante de Ciência da Computação na Universidade Federal de Goiás (UFG). Construo pipelines de dados batch e streaming, do dado bruto à camada pronta para análise. 
+ 
+- **Foco atual:** ecossistema Spark e computação em nuvem 
+- **Estudando:** modelagem dimensional e tipos de bancos aplicados a determinados contextos
+- **Contato:** lucasansodev@gmail.com
+ 
 ---
-
-## Tecnologias
-
-### Ingestão & Orquestração
-<table width="100%">
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" height="40" width="50"></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" alt="Airflow" height="40" width="50"></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" alt="Kafka" height="40" width="50"></td>
-  </tr>
-</table>
-
-### Processamento & Cloud
-<table width="100%">
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" alt="PySpark" height="40" width="50"></td>
-    <td align="center"><img src="https://1000logos.net/wp-content/uploads/2025/01/Databricks-Emblem.png" alt="Databricks" height="40" width="70"></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="GCP" height="40" width="50"></td>
-  </tr>
-</table>
-
-### Armazenamento de Dados
-<table width="100%">
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" height="40" width="50"></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" height="40" width="50"></td>
-  </tr>
-</table>
-
----
-
-## Conecte-se comigo
-
-<table width="100%">
-  <tr>
-    <td align="center">
-      <a href="https://www.linkedin.com/in/sansolucas" target="_blank">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=lucasansodev@gmail.com" target="_blank">
-        <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://discord.com/users/392701031894614026" target="_blank">
-        <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white">
-      </a>
-    </td>
-  </tr>
-</table>
+ 
+### Stack
+ 
+#### Linguagens & Processamento
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+ 
+#### Ingestão & Orquestração
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+ 
+#### Armazenamento & Cloud
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
