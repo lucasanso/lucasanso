@@ -1,6 +1,6 @@
 # Lucas Santos · Engenharia de Dados
 
-Estudante de Ciência da Computação na Universidade Federal de Goiás (UFG). Construo pipelines de dados batch e streaming, do dado bruto à camada pronta para análise.
+Bacharelando de Ciência da Computação na Universidade Federal de Goiás (UFG). Construo pipelines de dados batch e streaming, do dado bruto à camada pronta para análise.
 
 - **Foco atual:** ecossistema Spark e computação em nuvem com Google Cloud Platform (GCP)
 - **Estudando:** modelagem dimensional e escolha de bancos (OLTP, OLAP e NoSQL)
